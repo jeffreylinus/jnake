@@ -1,0 +1,16 @@
+# .gitignore
+# build artifacts
+*.o
+*.out
+*.exe
+jnake
+
+# temp files
+*.swp
+*.tmp
+*.log
+
+# OS cruft
+.DS_Store
+Thumbs.db
+/.vscode/
